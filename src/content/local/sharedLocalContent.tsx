@@ -1,4 +1,3 @@
-/* eslint-disable react-refresh/only-export-components */
 import { ArrowRight, ArrowUpRight, MapPin, ShieldCheck } from 'lucide-react';
 import { Link } from 'react-router-dom';
 import { COFRAC_ACCREDITATION_URL } from '../accreditationLinks';
@@ -73,7 +72,7 @@ export const LOCAL_V6_COMMON_PROCEDURE = {
     href: '/procedure',
     label: 'La procédure en détail',
   },
-  note: 'Nos inspecteurs vous accompagnent à chaque étape, de votre demande à la remise des documents de classement.',
+  note: 'Nos inspecteurs assurent le suivi de votre dossier, de votre demande à la remise des documents de classement.',
 } as const;
 
 export const LOCAL_V6_HERO_NOTE = {

@@ -120,7 +120,7 @@ export const SEO_ROUTES: Record<string, SeoRouteConfig> = {
     lastModified: '2026-09-07',
     title: 'Classement officiel de meublé de tourisme',
     description:
-      'Etoilys accompagne les propriétaires de meublés de tourisme pour obtenir leur classement officiel dans les secteurs actuellement couverts.',
+      "Etoilys réalise les visites officielles de classement des meublés de tourisme dans ses secteurs d'intervention. Organisme accrédité Cofrac.",
     ogImageKey: 'homeHero',
     lcpImageKey: 'homeHero',
     lcpImageSizes: '(min-width: 900px) 50vw, 100vw',
@@ -380,7 +380,7 @@ export const SEO_ROUTES: Record<string, SeoRouteConfig> = {
     lastModified: '2026-07-10',
     title: 'Official classification of your furnished tourist accommodation',
     description:
-      'Etoilys supports you in obtaining the official star classification of your furnished tourist accommodation.',
+      'Etoilys carries out official classification inspections of furnished tourist accommodation in its service areas. Cofrac-accredited inspection body.',
     breadcrumbLabel: 'Home',
     ogImageKey: 'homeHero',
     lcpImageKey: 'homeHero',
@@ -465,7 +465,7 @@ export const SEO_ROUTES: Record<string, SeoRouteConfig> = {
     lastModified: '2026-09-07',
     title: 'Vakantiewoning classificeren in Frankrijk',
     description:
-      'Etoilys begeleidt eigenaars bij de officiële sterrenclassificatie van hun Franse vakantiewoning in de momenteel bediende gebieden.',
+      'Etoilys voert officiële inspecties uit voor de sterrenclassificatie van vakantiewoningen in zijn werkgebieden in Frankrijk. Geaccrediteerd door Cofrac.',
     breadcrumbLabel: 'Home',
     ogImageKey: 'homeHero',
     lcpImageKey: 'homeHero',

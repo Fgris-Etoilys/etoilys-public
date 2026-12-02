@@ -105,7 +105,7 @@ export const homePageContent = {
         accent: 'meublé de tourisme',
       },
       description:
-        'Etoilys vous accompagne pour obtenir le classement officiel en étoiles de votre meublé de tourisme.',
+        'Etoilys réalise la visite officielle de classement en étoiles de votre meublé de tourisme.',
       primaryCta: {
         label: 'Demander mon classement',
         href: '/demande-classement',
@@ -147,7 +147,7 @@ export const homePageContent = {
       imageAlt: 'Salon lumineux avec canapé gris, fauteuil en bois et mur vert doux',
       title: 'Pourquoi choisir Etoilys ?',
       description:
-        'Des spécialistes du classement, des outils pour vous préparer et un accompagnement à chaque étape.',
+        'Des spécialistes du classement, des outils pour vous préparer et une procédure de classement simple.',
       items: [
         {
           icon: 'star',
@@ -256,7 +256,7 @@ export const homePageContent = {
     finalCta: {
       title: 'Lancez votre démarche de classement.',
       description:
-        "Etoilys prend en charge l'intégralité de la procédure. Un inspecteur de proximité vous accompagne de la première prise de contact jusqu'à la délivrance de votre certificat officiel.",
+        "Etoilys prend en charge l'intégralité de la procédure de classement. Un inspecteur de proximité assure le suivi de votre dossier, de la première prise de contact à la délivrance de votre certificat de visite.",
       cta: {
         label: 'Demander mon classement',
         href: '/demande-classement',
@@ -272,7 +272,7 @@ export const homePageContent = {
         accent: 'furnished tourist accommodation',
       },
       description:
-        'Etoilys supports you in obtaining the official star classification of your furnished tourist accommodation.',
+        'Etoilys carries out official star-rating inspections of furnished tourist accommodation.',
       primaryCta: {
         label: 'Request your classification',
         href: '/en/request-a-classification',
@@ -314,7 +314,7 @@ export const homePageContent = {
       imageAlt: 'Sunlit living room with a grey sofa, wooden armchair and soft green wall',
       title: 'Why choose Etoilys?',
       description:
-        'Classification specialists, resources to prepare your property and support at every stage.',
+        'Classification specialists, tools to help you prepare and a straightforward classification process.',
       items: [
         {
           icon: 'star',
@@ -453,7 +453,7 @@ export const homePageContent = {
     finalCta: {
       title: 'Start your classification process.',
       description:
-        'Etoilys takes care of the entire procedure. A local inspector supports you from the first contact through to the delivery of your official certificate.',
+        'Etoilys handles the entire classification process. A local inspector manages your file from the first contact to the delivery of your inspection certificate.',
       cta: {
         label: 'Request your classification',
         href: '/en/request-a-classification',
@@ -469,7 +469,7 @@ export const homePageContent = {
         accent: 'vakantiewoning in Frankrijk',
       },
       description:
-        'Etoilys begeleidt u in de momenteel bediende gebieden bij het verkrijgen van de officiële sterrenclassificatie van uw vakantiewoning, juridisch aangeduid als een “meublé de tourisme” in Frankrijk.',
+        'Etoilys voert officiële inspecties uit voor de sterrenclassificatie van vakantiewoningen in Frankrijk, binnen zijn huidige werkgebieden.',
       primaryCta: {
         label: 'Classificatie aanvragen',
         href: '/nl/classificatie-aanvragen',
@@ -511,7 +511,7 @@ export const homePageContent = {
       imageAlt: 'Lichte woonkamer met grijze bank, houten fauteuil en zachtgroene muur',
       title: 'Waarom Etoilys?',
       description:
-        'Classificatiespecialisten, hulpmiddelen ter voorbereiding en begeleiding bij elke stap.',
+        'Classificatiespecialisten, hulpmiddelen ter voorbereiding en een eenvoudige classificatieprocedure.',
       items: [
         {
           icon: 'star',
@@ -649,7 +649,7 @@ export const homePageContent = {
     finalCta: {
       title: 'Start uw classificatieprocedure.',
       description:
-        'Etoilys verzorgt de volledige procedure. Een lokale inspecteur begeleidt u vanaf het eerste contact tot aan de afgifte van het officiële certificaat.',
+        'Etoilys verzorgt de volledige classificatieprocedure. Een lokale inspecteur volgt uw dossier op vanaf het eerste contact tot de afgifte van uw inspectiecertificaat.',
       cta: {
         label: 'Classificatie aanvragen',
         href: '/nl/classificatie-aanvragen',

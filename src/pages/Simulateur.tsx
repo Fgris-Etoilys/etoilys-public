@@ -524,8 +524,8 @@ export default function Simulateur() {
           <div>
             <h2 id="official-visit-title">Prêt pour la visite officielle ?</h2>
             <p>
-              Etoilys vous accompagne vers le classement de votre meublé, en tant qu’organisme de
-              contrôle accrédité Cofrac Inspection n°3-2394.
+              Etoilys réalise les visites officielles de classement en tant qu’organisme de contrôle
+              accrédité Cofrac Inspection n°3-2394.
             </p>
           </div>
           <div className="simulator-next-actions">

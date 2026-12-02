@@ -210,6 +210,27 @@ export const faqPageContent: Record<Locale, FaqPageContent> = {
             ),
           },
           {
+            question: 'Etoilys peut-il me conseiller pour obtenir mon classement ?',
+            answer: (
+              <div className="space-y-3">
+                <p>
+                  Non. En tant qu’organisme d’inspection accrédité par le Cofrac, Etoilys est tenu
+                  de garantir l’impartialité de ses évaluations.
+                </p>
+                <p>
+                  Nous pouvons vous expliquer la réglementation, les critères du référentiel de
+                  classement et le déroulement de la visite d’inspection. En revanche, nous ne
+                  fournissons aucun conseil personnalisé sur les travaux, les aménagements ou les
+                  équipements à prévoir pour obtenir un classement.
+                </p>
+                <p>
+                  Notre mission consiste à évaluer objectivement la conformité de votre meublé de
+                  tourisme aux exigences du référentiel national de classement.
+                </p>
+              </div>
+            ),
+          },
+          {
             question: 'Le classement peut-il se faire à distance ?',
             answer: (
               <>
@@ -571,6 +592,26 @@ export const faqPageContent: Record<Locale, FaqPageContent> = {
                   label="Official French source"
                 />
               </>
+            ),
+          },
+          {
+            question: 'Can Etoilys advise me on how to obtain a star rating?',
+            answer: (
+              <div className="space-y-3">
+                <p>
+                  No. As a Cofrac-accredited inspection body, Etoilys is required to ensure the
+                  impartiality of its assessments.
+                </p>
+                <p>
+                  We can explain the regulations, the official classification criteria and how the
+                  inspection is conducted. However, we do not provide personalised advice on
+                  renovations, improvements or equipment needed to obtain a star rating.
+                </p>
+                <p>
+                  Our role is to objectively assess whether your furnished tourist accommodation
+                  meets the requirements of the French national classification standard.
+                </p>
+              </div>
             ),
           },
           {
@@ -939,6 +980,27 @@ export const faqPageContent: Record<Locale, FaqPageContent> = {
                   label="Officiële Franse bron"
                 />
               </>
+            ),
+          },
+          {
+            question: 'Kan Etoilys mij adviseren over het verkrijgen van een sterrenclassificatie?',
+            answer: (
+              <div className="space-y-3">
+                <p>
+                  Nee. Als door Cofrac geaccrediteerde inspectie-instelling moet Etoilys de
+                  onpartijdigheid van haar beoordelingen waarborgen.
+                </p>
+                <p>
+                  Wij kunnen u uitleg geven over de regelgeving, de officiële classificatiecriteria
+                  en het verloop van het inspectiebezoek. Wij geven echter geen persoonlijk advies
+                  over verbouwingen, aanpassingen of uitrusting om een sterrenclassificatie te
+                  verkrijgen.
+                </p>
+                <p>
+                  Onze taak is om objectief te beoordelen of uw vakantiewoning voldoet aan de eisen
+                  van het Franse nationale classificatiereferentiekader.
+                </p>
+              </div>
             ),
           },
           {
