@@ -317,6 +317,14 @@ export default function Recrutement() {
               construisez votre réseau, réalisez les visites de classement avec méthode et
               accompagnez les propriétaires avec clarté et professionnalisme.
             </p>
+            <p className="leading-comfortable">
+              En tant qu’organisme d’inspection accrédité par le Cofrac, Etoilys est tenu de
+              garantir l’impartialité de ses évaluations. Votre mission consiste à évaluer
+              objectivement la conformité des logements au référentiel de classement. Vous pouvez
+              expliquer la réglementation, les critères de classement et les constats réalisés, mais
+              votre rôle ne consiste en aucun cas à fournir des prestations de conseil aux
+              propriétaires.
+            </p>
           </div>
         </div>
       </section>

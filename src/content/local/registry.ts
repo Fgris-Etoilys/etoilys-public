@@ -119,7 +119,7 @@ export const LOCAL_REGISTRY: LocalRegistryEntry[] = [
       lastModified: '2026-09-19',
       title: 'Classement gîte, Airbnb et meublé de tourisme en Gironde',
       description:
-        'Etoilys accompagne les propriétaires de meublés de tourisme en Gironde : classement officiel, zones d’intervention, procédure, fiscalité, taxe de séjour et demande en ligne.',
+        "Etoilys réalise les visites officielles de classement des meublés de tourisme en Gironde : zones d'intervention, procédure, fiscalité, taxe de séjour et demande en ligne.",
       breadcrumbLabel: 'Gironde',
       ogImageKey: 'girondeHero',
       lcpImageKey: 'girondeHero',
@@ -216,7 +216,7 @@ export const LOCAL_REGISTRY: LocalRegistryEntry[] = [
       lastModified: '2026-09-17',
       title: 'Classement gîte, Airbnb et meublé de tourisme dans le Lot-et-Garonne',
       description:
-        'Etoilys accompagne les propriétaires de gîtes, locations saisonnières et meublés de tourisme dans le Lot-et-Garonne pour leur classement officiel.',
+        'Etoilys réalise les visites officielles de classement des gîtes, locations saisonnières et meublés de tourisme dans le Lot-et-Garonne.',
       breadcrumbLabel: 'Lot-et-Garonne',
       ogImageKey: 'lotEtGaronneHero',
       lcpImageKey: 'lotEtGaronneHero',
@@ -244,7 +244,7 @@ export const LOCAL_REGISTRY: LocalRegistryEntry[] = [
       lastModified: '2026-09-29',
       title: 'Classement gîte, Airbnb et meublé de tourisme dans le Lot',
       description:
-        'Etoilys accompagne les propriétaires de gîtes, locations saisonnières et meublés de tourisme dans le Lot pour leur classement officiel.',
+        'Etoilys réalise les visites officielles de classement des gîtes, locations saisonnières et meublés de tourisme dans le Lot.',
       breadcrumbLabel: 'Lot',
       ogImageKey: 'lotHero',
       lcpImageKey: 'lotHero',
@@ -341,7 +341,7 @@ export const LOCAL_REGISTRY: LocalRegistryEntry[] = [
       lastModified: '2026-09-18',
       title: 'Classement gîte, Airbnb et meublé de tourisme en Aveyron',
       description:
-        'Etoilys accompagne les propriétaires de gîtes, locations saisonnières et meublés de tourisme en Aveyron pour leur classement officiel.',
+        'Etoilys réalise les visites officielles de classement des gîtes, locations saisonnières et meublés de tourisme en Aveyron.',
       breadcrumbLabel: 'Aveyron',
       ogImageKey: 'aveyronHero',
       lcpImageKey: 'aveyronHero',

@@ -27,7 +27,6 @@ import SimulateurFiscalClassement from './pages/SimulateurFiscalClassement';
 import Simulateur from './pages/Simulateur';
 import SimulationClassement from './pages/SimulationClassement';
 import FAQ from './pages/FAQ';
-// import Equipe from './pages/Equipe'; // TODO: réactiver quand la page sera prête
 import Actualites from './pages/Actualites';
 import ArticleMeubles20252026 from './pages/actualites/MeublesChangements20252026';
 import ArticleMicroBic2026 from './pages/actualites/MicroBic2026';
@@ -101,7 +100,6 @@ export default function AppRoutes() {
         <Route path="simulateur" element={<Simulateur />} />
         <Route path="simulateur/:simulationId" element={<SimulationClassement />} />
         <Route path="faq" element={<FAQ />} />
-        {/* <Route path="equipe" element={<Equipe />} /> */}
         {/* TODO: réactiver quand la page sera prête */}
         <Route path="actualites" element={<Actualites />} />
         <Route
