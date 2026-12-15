@@ -454,6 +454,13 @@ export default function ArticleMicroBic2026() {
         </Link>
         .
       </p>
+      <p className="text-muted leading-comfortable mb-4">
+        Pour les évolutions en discussion, consultez{' '}
+        <Link to="/actualites/plf-2027-meubles-tourisme" className="article-inline-link">
+          notre suivi du PLF 2027 pour les meublés de tourisme
+        </Link>
+        .
+      </p>
 
       {/* Section 4 */}
       <ArticleSectionHeading id="pourquoi-cet-ecart-fiscal-change-vraiment-la-donne-pour-un-proprietaire">

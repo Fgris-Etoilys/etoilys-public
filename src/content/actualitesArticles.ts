@@ -196,7 +196,7 @@ const articleContent: ActualiteArticleContent[] = [
     imageKey: 'articleMeubles20252026',
     href: '/actualites/meubles-de-tourisme-ce-qui-change-vraiment-en-2025-2026',
     category: 'reglementation',
-    readingTimeMinutes: 8,
+    readingTimeMinutes: 10,
     relatedArticleSlugs: [
       'dpe-meubles-tourisme-2026-2034',
       'airbnb-residence-principale-limite-90-jours',
@@ -212,7 +212,7 @@ const articleContent: ActualiteArticleContent[] = [
     imageKey: 'articleResidence90Jours',
     href: '/actualites/airbnb-residence-principale-limite-90-jours',
     category: 'reglementation',
-    readingTimeMinutes: 9,
+    readingTimeMinutes: 11,
     relatedArticleSlugs: [
       'meubles-de-tourisme-ce-qui-change-vraiment-en-2025-2026',
       'copropriete-location-touristique-reglement',
@@ -302,9 +302,9 @@ const articleContent: ActualiteArticleContent[] = [
   {
     title: 'API Meublés : tous les propriétaires devront déclarer leur meublé de tourisme',
     excerpt:
-      'Tous les loueurs devront obtenir un numéro d’enregistrement national via API Meublés. Ce qui change à partir du 20 mai 2026.',
+      'Tous les loueurs devront obtenir un numéro d’enregistrement national via API Meublés. Ouverture prévue au premier trimestre 2027 : ce qui change et que faire d’ici là.',
     relatedSummary:
-      'Enregistrement national et API Meublés : comprendre le nouveau circuit de déclaration des locations touristiques.',
+      'Enregistrement national et API Meublés : le calendrier prévu pour 2027 et les démarches à suivre en attendant.',
     imageKey: 'articleApiMeubles',
     href: '/actualites/api-meubles-declaration-meuble-tourisme',
     category: 'obligations',
@@ -334,13 +334,13 @@ const articleContent: ActualiteArticleContent[] = [
   {
     title: 'PLF 2027 : ce qui pourrait changer pour les propriétaires de meublés de tourisme',
     excerpt:
-      'Les députés ont voté un micro-BIC à 71 % d’abattement pour les meublés de tourisme classés et retiré le plafonnement de l’amortissement LMNP. Ce qui change, ce qui reste à confirmer.',
+      'Amortissement LMNP plafonné même pour les loueurs déjà en activité, abattement de 71 % écarté pour les meublés classés : où en est le budget 2027 après le 49.3 de décembre.',
     relatedSummary:
-      'Micro-BIC à 71 % pour les meublés classés, plafonnement de l’amortissement retiré : ce que les députés ont voté sur le PLF 2027.',
+      'Amortissement LMNP plafonné, abattement de 71 % écarté pour les meublés classés : l’état du PLF 2027 après le 49.3.',
     imageKey: 'articlePlf2027MeublesTourisme',
     href: '/actualites/plf-2027-meubles-tourisme',
     category: 'fiscalite',
-    readingTimeMinutes: 8,
+    readingTimeMinutes: 7,
     relatedArticleSlugs: [
       'micro-bic-2026-meuble-classe-vs-non-classe',
       'meuble-classe-non-classe-seuils-micro-bic',

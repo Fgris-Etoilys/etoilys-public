@@ -178,7 +178,7 @@ const articleSources = (
         id: 'direction-generale-des-entreprises-api-meubles-guichet-unique-de-centralisation-des-donnees-d-activ-8',
         organization: 'Direction générale des Entreprises',
         title:
-          "API Meublés, guichet unique de centralisation des données d'activité des intermédiaires de meublés de tourisme—publié le 5 mars 2026, mis à jour le 23 juillet 2026",
+          "API Meublés, guichet unique de centralisation des données d'activité des intermédiaires de meublés de tourisme—publié le 5 mars 2026, mis à jour le 26 novembre 2026",
         url: 'https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/lapi-meubles-guichet-unique-de-centralisation',
       },
       {
@@ -737,9 +737,9 @@ export default function ArticleResidencePrincipale90Jours() {
                   <p className="mb-3">
                     Depuis le 20 mai 2026, le Code du tourisme prévoit une déclaration soumise à
                     enregistrement via un téléservice national pour les meublés de tourisme. En
-                    pratique, la DGE indiquait dans sa mise à jour du 23 juillet 2026 que la version
-                    suivante d'API Meublés et ce téléservice sont annoncés pour le quatrième
-                    trimestre 2026. Jusqu'à sa mise en service, vos obligations restent celles
+                    pratique, ce téléservice n'est pas encore ouvert : dans sa mise à jour du 26
+                    novembre 2026, la DGE prévoit sa mise en service au premier trimestre 2027, avec
+                    la prochaine version d'API Meublés. Jusque-là, vos obligations restent celles
                     prévues dans votre commune : si elle a mis en place une procédure
                     d'enregistrement, vous devez continuer à l'utiliser.
                   </p>

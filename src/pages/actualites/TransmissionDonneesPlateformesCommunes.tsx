@@ -126,6 +126,7 @@ const articleSources = (
         title:
           "API Meublés, guichet unique de centralisation des données d'activité des intermédiaires",
         url: 'https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/lapi-meubles-guichet-unique-de-centralisation',
+        detail: 'Page mise à jour le 26 novembre 2026.',
       },
       {
         id: 'legifrance-code-du-tourisme-article-l-324-2-1-2',
@@ -345,9 +346,9 @@ export default function ArticleTransmissionDonneesPlateformesCommunes() {
       <p className="text-muted leading-comfortable mb-4">
         Les décrets n° 2026-196 et n° 2026-197 du <strong>19 mars 2026</strong> ont précisé le cadre
         de transmission et créé le traitement de données API Meublés. La version bêta, destinée aux
-        collectivités déjà habilitées, a été déployée à partir de mars 2026. La DGE annonce la
-        version finale pour le <strong>second semestre 2026</strong>, sans fixer à ce stade de date
-        d&apos;ouverture plus précise.
+        collectivités déjà habilitées, a été déployée à partir de mars 2026. La DGE prévoit
+        désormais la version suivante, ouverte à toutes les communes et intercommunalités
+        compétentes, au <strong>premier trimestre 2027</strong>, sans date plus précise.
       </p>
       <p className="text-muted leading-comfortable mb-4">
         Pour la majorité des intermédiaires, la période de transmission est{' '}
@@ -357,9 +358,10 @@ export default function ArticleTransmissionDonneesPlateformesCommunes() {
         concernée.
       </p>
       <p className="text-muted leading-comfortable mb-4">
-        Dans la version finale, les loueurs devront demander un nouveau numéro d&apos;enregistrement
-        national pour chaque meublé de tourisme via le téléservice national. Les anciens numéros
-        locaux resteront utilisables pendant une période transitoire, puis deviendront invalides.
+        Avec cette prochaine version, les loueurs devront demander un nouveau numéro
+        d&apos;enregistrement national pour chaque meublé de tourisme via le téléservice national.
+        Ceux qui ont déjà un numéro local disposeront de plusieurs mois pour le renouveler. Passé ce
+        délai, les anciens numéros deviendront invalides.
       </p>
       <p className="text-muted leading-comfortable mb-4">
         Cette transition concerne l&apos;enregistrement des logements. Pour un décryptage centré sur
@@ -414,7 +416,7 @@ export default function ArticleTransmissionDonneesPlateformesCommunes() {
         {[
           "Vérifier que le numéro d'enregistrement affiché sur chaque annonce est correct.",
           "Vérifier que l'adresse du logement est cohérente entre la déclaration, les plateformes et les annonces.",
-          'Demander le nouveau NER national quand la version finale du téléservice sera ouverte.',
+          "Demander le nouveau numéro d'enregistrement national dès l'ouverture du téléservice, prévue au premier trimestre 2027.",
           "Remplacer l'ancien numéro pendant la période transitoire, avant qu'il ne devienne invalide.",
           'Suivre le nombre de jours loués, surtout pour une résidence principale.',
           "Ne pas supposer que « si la plateforme accepte l'annonce, tout est conforme ».",

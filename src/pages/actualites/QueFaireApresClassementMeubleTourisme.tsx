@@ -93,6 +93,7 @@ const officialSources = [
     organization: 'DGE',
     title: 'API Meublés et téléservice national',
     url: 'https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/lapi-meubles-guichet-unique-de-centralisation',
+    detail: 'Page mise à jour le 26 novembre 2026.',
   },
   {
     id: 'service-public-entreprendre-bareme-2026-de-la-taxe-de-sejour-7',
@@ -289,12 +290,14 @@ export default function ArticleQueFaireApresClassementMeubleTourisme() {
       </p>
       <div className="article-callout-muted mb-6 p-5">
         <p className="text-h4 font-playfair font-semibold text-ink mb-3">
-          Attention au calendrier 2026
+          Attention au calendrier du téléservice national
         </p>
         <p className="text-muted leading-comfortable">
-          Au 8 juillet 2026, le téléservice national définitif n’est pas encore ouvert aux loueurs.
-          Continuez à suivre la procédure indiquée par votre commune. Un nouveau numéro national
-          devra être demandé lorsque le téléservice sera lancé.
+          En décembre 2026, le téléservice national n’est pas encore ouvert aux loueurs. La DGE
+          prévoit sa mise en service au premier trimestre 2027. D’ici là, continuez à suivre la
+          procédure indiquée par votre commune. Ensuite, vous devrez demander un nouveau numéro
+          national. Si vous avez déjà un numéro délivré par la commune, vous disposerez de plusieurs
+          mois pour le renouveler.
         </p>
         <p className="text-muted leading-comfortable mt-3">
           Pour situer cette transition, vous pouvez{' '}

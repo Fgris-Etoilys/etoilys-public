@@ -274,9 +274,9 @@ export const SEO_ROUTES: Record<string, SeoRouteConfig> = {
     ogImageKey: 'articleDpeMeublesTourisme',
   },
   '/actualites/api-meubles-declaration-meuble-tourisme': {
-    title: 'API Meublés : déclaration obligatoire des meublés de tourisme',
+    title: 'API Meublés : déclaration et numéro d\u2019enregistrement en 2027',
     description:
-      'Tous les propriétaires de meublés de tourisme devront demander un numéro d\u2019enregistrement national via API Meublés. Voici ce qui change à partir du 20 mai 2026.',
+      'Le téléservice national API Meublés est prévu au premier trimestre 2027. Qui devra demander un numéro d\u2019enregistrement et que faire en attendant ?',
     breadcrumbLabel: 'API Meublés : déclaration obligatoire',
     ogImageKey: 'articleApiMeubles',
   },
@@ -313,10 +313,10 @@ export const SEO_ROUTES: Record<string, SeoRouteConfig> = {
     ogImageKey: 'articleRipostVoyageurRefuseQuitter',
   },
   '/actualites/plf-2027-meubles-tourisme': {
-    lastModified: '2026-11-01',
-    title: 'PLF 2027 et meublés de tourisme : les mesures à suivre',
+    lastModified: '2026-12-15',
+    title: 'PLF 2027 : LMNP et meublés de tourisme, où en est-on ?',
     description:
-      'Micro-BIC à 71 % pour les meublés classés, plafonnement de l’amortissement LMNP retiré : ce que les députés ont changé dans le PLF 2027 le 30 octobre.',
+      'L’amortissement LMNP serait plafonné, même pour les loueurs déjà en activité, et les 71 % écartés pour les meublés classés : le PLF 2027 après le 49.3.',
     breadcrumbLabel: 'PLF 2027 et meublés de tourisme',
     ogImageKey: 'articlePlf2027MeublesTourisme',
   },

@@ -59,10 +59,11 @@ export const NARBONNE_COTE_DU_MIDI_TAX_MODULE: LocalV6TaxModule = {
 
 // Sources vérifiées le 9 novembre 2026. Portail communal de déclaration et portail intercommunal de
 // taxe de séjour restent distincts. Téléservice national d’enregistrement annoncé par la DGE pour
-// le quatrième trimestre 2026, sans date ni ouverture confirmée : revoir la première carte et la
-// FAQ sur la déclaration à son ouverture. L’envoi de la décision par courriel vient de la page
-// classement de l’office de tourisme, non liée car elle présente des organismes concurrents : la
-// carte renvoie vers la page de la Ville de Narbonne, qui donne les coordonnées du service.
+// le premier trimestre 2027 (page du 26 novembre 2026), sans date ni ouverture confirmée : revoir la
+// première carte et la FAQ sur la déclaration à son ouverture. L’envoi de la décision par courriel
+// vient de la page classement de l’office de tourisme, non liée car elle présente des organismes
+// concurrents : la carte renvoie vers la page de la Ville de Narbonne, qui donne les coordonnées du
+// service.
 export const NARBONNE_COTE_DU_MIDI_TERRITORIAL_MODULE: LocalV6TerritorialModule = {
   type: 'territorial-service',
   title: 'Les démarches utiles pour votre meublé à Narbonne et sur la Côte du Midi',

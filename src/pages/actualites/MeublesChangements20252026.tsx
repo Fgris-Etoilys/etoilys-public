@@ -93,9 +93,9 @@ const keyTakeawaysBlock = (
         content: (
           <>
             Depuis le <strong>20 mai 2026</strong>, le Code du tourisme prévoit une déclaration
-            soumise à enregistrement auprès d'un téléservice national, mais la DGE décrit encore un
-            déploiement opérationnel en deux temps avec une version finale annoncée pour le second
-            semestre 2026.
+            soumise à enregistrement auprès d'un téléservice national. Ce service n'est pas encore
+            ouvert aux loueurs : la DGE prévoit sa mise en service au{' '}
+            <strong>premier trimestre 2027</strong>.
           </>
         ),
       },
@@ -140,7 +140,7 @@ const articleSources = (
       {
         id: 'api-meubles-dge-5-mars-2026-6',
         organization: 'API Meublés',
-        title: 'DGE/5 mars 2026',
+        title: 'page de la DGE mise à jour le 26 novembre 2026',
         url: 'https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/lapi-meubles-guichet-unique-de-centralisation',
       },
       {
@@ -210,9 +210,9 @@ export default function ArticleMeubles20252026() {
           <p className="text-xl leading-comfortable text-muted mb-10">
             Depuis 2025, les plus gros changements pour les propriétaires de meublés de tourisme ne
             concernent pas la grille de classement elle-même, mais la fiscalité, les pouvoirs des
-            communes, le DPE, la copropriété et l'enregistrement. Au 7 juin 2026, le plus important
-            est de distinguer ce qui s'applique partout en France de ce qui dépend encore de la
-            commune, du statut du logement ou du calendrier de déploiement administratif.
+            communes, le DPE, la copropriété et l'enregistrement. En décembre 2026, le plus
+            important est de distinguer ce qui s'applique partout en France de ce qui dépend encore
+            de la commune, du statut du logement ou du calendrier de déploiement administratif.
           </p>
         </>
       }
@@ -254,7 +254,7 @@ export default function ArticleMeubles20252026() {
         classement elle-même.
       </p>
       <p className="text-muted leading-comfortable mb-4">
-        Au 7 juin 2026, le classement des meublés de tourisme reste une démarche officielle,
+        En décembre 2026, le classement des meublés de tourisme reste une démarche officielle,
         facultative, valable 5 ans, fondée sur une grille nationale. Il n'y a pas eu de nouveau
         référentiel homologué remplaçant la grille actuelle sur la période 2025-2026. En revanche,
         Atout France a publié en septembre 2025 une{' '}
@@ -340,6 +340,13 @@ export default function ArticleMeubles20252026() {
         .
       </p>
       <p className="text-muted leading-comfortable mb-4">
+        Le budget 2027 est encore en discussion :{' '}
+        <Link to="/actualites/plf-2027-meubles-tourisme" className="article-inline-link">
+          notre suivi du PLF 2027 pour les meublés de tourisme
+        </Link>{' '}
+        fait le point sur le micro-BIC et l'amortissement en LMNP.
+      </p>
+      <p className="text-muted leading-comfortable mb-4">
         Il faut aussi éviter une erreur fréquente : beaucoup de contenus en ligne reprennent encore
         d'anciens seuils. Pour vérifier les paramètres en vigueur, il faut s'appuyer sur la{' '}
         <a
@@ -396,7 +403,7 @@ export default function ArticleMeubles20252026() {
           </span>
           <span>
             quelle procédure d'enregistrement s'applique au moment de la démarche : encore auprès de
-            la commune, ou via le téléservice national lorsque la version finale sera déployée ;
+            la commune, ou via le téléservice national lorsqu'il sera ouvert ;
           </span>
         </li>
         <li className="flex gap-3">
@@ -525,7 +532,7 @@ export default function ArticleMeubles20252026() {
         préalablement à une déclaration soumise à enregistrement auprès d'un téléservice national.
       </p>
       <p className="text-muted leading-comfortable mb-4">
-        En pratique, la DGE présente encore le dispositif{' '}
+        En pratique, ce téléservice n'est pas encore ouvert. La DGE déploie{' '}
         <a
           href="https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/lapi-meubles-guichet-unique-de-centralisation"
           target="_blank"
@@ -534,14 +541,14 @@ export default function ArticleMeubles20252026() {
         >
           API Meublés
         </a>{' '}
-        comme un déploiement en deux temps : la version bêta, accessible depuis début mars 2026,
-        laisse les loueurs s'enregistrer directement auprès des communes ; la version finale,
-        annoncée pour le second semestre 2026, doit permettre l'enregistrement direct de chaque
-        meublé sur le téléservice national.
+        en deux temps : la version bêta, accessible depuis début mars 2026, laisse les loueurs
+        s'enregistrer directement auprès des communes ; la version suivante, prévue au premier
+        trimestre 2027, doit permettre l'enregistrement direct de chaque meublé sur le téléservice
+        national.
       </p>
       <p className="text-muted leading-comfortable mb-4">
         Le point à retenir est donc simple : le cadre juridique national est désormais posé, mais
-        tant que la version finale n'est pas pleinement déployée, un propriétaire doit vérifier la
+        tant que le téléservice national n'est pas ouvert, un propriétaire doit vérifier la
         procédure réellement applicable auprès de sa commune et suivre les informations officielles
         sur API Meublés.
       </p>

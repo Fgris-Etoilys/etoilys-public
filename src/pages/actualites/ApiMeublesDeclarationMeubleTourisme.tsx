@@ -66,9 +66,9 @@ const keyTakeawaysBlock = (
         id: 'apimeublesdeclarationmeubletourisme-takeaway-3',
         content: (
           <>
-            Le cadre légal a basculé depuis le <strong>20 mai 2026</strong>, mais la DGE indique que
-            le téléservice final destiné aux loueurs doit ouvrir au{' '}
-            <strong>second semestre 2026</strong>.
+            Le cadre légal a changé le <strong>20 mai 2026</strong>, mais le téléservice national
+            n&apos;est pas encore ouvert aux loueurs. La DGE prévoit désormais sa mise en service au{' '}
+            <strong>premier trimestre 2027</strong>.
           </>
         ),
       },
@@ -104,6 +104,7 @@ const articleSources = (
         title:
           'API Meublés, guichet unique de centralisation des données d’activité des intermédiaires de meublés de tourisme',
         url: 'https://www.entreprises.gouv.fr/espace-entreprises/s-informer-sur-la-reglementation/lapi-meubles-guichet-unique-de-centralisation',
+        detail: 'Page mise à jour le 26 novembre 2026.',
       },
       {
         id: 'legifrance-code-du-tourisme-article-l-324-1-1-version-applicable-a-partir-d-2',
@@ -167,13 +168,12 @@ export default function ArticleApiMeubles() {
           {/* Chapô */}
           <p className="text-xl leading-comfortable text-muted mb-10">
             Depuis le <strong>20 mai 2026</strong>, le cadre légal de déclaration des meublés de
-            tourisme a changé : tous les loueurs devront, à terme, obtenir un{' '}
+            tourisme a changé : tous les loueurs devront obtenir un{' '}
             <strong>numéro d&apos;enregistrement national</strong> via un téléservice connecté à{' '}
-            <strong>API Meublés</strong>. Le détail un peu gênant, sinon ce serait trop simple : la
-            version finale du service destiné aux propriétaires est annoncée pour le{' '}
-            <strong>second semestre 2026</strong>. En pratique, il faut donc comprendre ce qui
-            change, se préparer à redéclarer son meublé, et suivre les démarches transitoires en
-            attendant l&apos;ouverture du nouveau service.
+            <strong>API Meublés</strong>. Ce service n&apos;est pas encore ouvert : d&apos;abord
+            annoncé pour le second semestre 2026, il est désormais prévu par la Direction générale
+            des Entreprises (DGE) au <strong>premier trimestre 2027</strong>. D&apos;ici là, suivez
+            la procédure de votre commune et préparez-vous à redéclarer votre meublé.
           </p>
         </>
       }
@@ -249,7 +249,7 @@ export default function ArticleApiMeubles() {
       </p>
       <div className="article-callout-muted mb-6 p-5">
         <p className="text-muted leading-comfortable">
-          La DGE est claire sur ce point : au lancement de la version finale d&apos;API Meublés,{' '}
+          La DGE est claire sur ce point : au lancement de la prochaine version d&apos;API Meublés,{' '}
           <strong>tous les loueurs, sans exception</strong>, devront demander un numéro
           d&apos;enregistrement auprès du téléservice national pour chaque meublé de tourisme mis en
           location.
@@ -318,11 +318,10 @@ export default function ArticleApiMeubles() {
         délivrance d&apos;un récépissé électronique avec un numéro de déclaration.
       </p>
       <p className="text-muted leading-comfortable mb-4">
-        En pratique, il faut toutefois distinguer le cadre légal et le déploiement opérationnel. La
-        DGE indique encore que le téléservice final destiné aux loueurs doit ouvrir au{' '}
-        <strong>second semestre 2026</strong>. Pendant cette période de transition, les
-        propriétaires doivent donc continuer à vérifier la procédure applicable auprès de la commune
-        du logement.
+        En pratique, il faut toutefois distinguer le cadre légal et l&apos;ouverture réelle du
+        service. Dans sa mise à jour du 26 novembre 2026, la DGE prévoit l&apos;ouverture du
+        téléservice national au <strong>premier trimestre 2027</strong>, sans date précise.
+        Jusque-là, vos obligations restent celles prévues dans la commune du logement.
       </p>
       <p className="text-muted leading-comfortable mb-6">Il faut donc distinguer deux choses :</p>
       <ResponsiveComparisonTable
@@ -350,7 +349,7 @@ export default function ArticleApiMeubles() {
             cells: {
               periode: 'Jusqu’au 20 mai 2026',
               effet:
-                'La déclaration peut encore passer par la démarche en ligne actuelle de Service-Public, par un formulaire ou par le service propre de certaines mairies.',
+                'La déclaration passait par la démarche en ligne de Service-Public, par un formulaire ou par le service propre de certaines mairies.',
             },
           },
           {
@@ -358,15 +357,15 @@ export default function ArticleApiMeubles() {
             cells: {
               periode: 'Depuis le 20 mai 2026',
               effet:
-                'Le nouveau cadre légal est en vigueur, mais le téléservice final API Meublés destiné aux loueurs n’est pas encore ouvert.',
+                'Le nouveau cadre légal est en vigueur, mais le téléservice national n’est pas encore ouvert aux loueurs. La procédure de la commune continue de s’appliquer.',
             },
           },
           {
-            key: 'second-semestre-2026',
+            key: 'premier-trimestre-2027',
             cells: {
-              periode: 'Second semestre 2026',
+              periode: 'Premier trimestre 2027 (calendrier prévisionnel)',
               effet:
-                'Le téléservice national relié à API Meublés doit permettre aux loueurs de demander leur nouveau numéro d’enregistrement national.',
+                'Le téléservice national doit ouvrir. Chaque loueur devra y demander un numéro d’enregistrement national pour chaque meublé mis en location.',
             },
           },
         ]}
@@ -474,10 +473,10 @@ export default function ArticleApiMeubles() {
         La réponse est simple : les anciens numéros ne resteront pas valables indéfiniment.
       </p>
       <p className="text-muted leading-comfortable mb-4">
-        La DGE indique qu&apos;au lancement de la version finale d&apos;API Meublés, tous les
-        loueurs devront demander un nouveau numéro d&apos;enregistrement national. Les loueurs déjà
-        titulaires d&apos;un numéro délivré sous l&apos;ancienne législation bénéficieront d&apos;un{' '}
-        <strong>délai raisonnable</strong> pour le renouveler.
+        La DGE indique qu&apos;au lancement de la prochaine version d&apos;API Meublés, tous les
+        loueurs devront demander un nouveau numéro d&apos;enregistrement national. Ceux qui ont déjà
+        un numéro délivré par leur commune disposeront d&apos;un{' '}
+        <strong>délai de plusieurs mois</strong> pour le renouveler.
       </p>
       <p className="text-muted leading-comfortable mb-4">
         Après cette période transitoire, les anciens numéros deviendront invalides et ne pourront
@@ -535,7 +534,7 @@ export default function ArticleApiMeubles() {
           'Identifier si votre logement est déclaré comme résidence principale ou non.',
           'Préparer une pièce d\u2019identité et, si le logement est votre résidence principale, votre avis d\u2019imposition.',
           'Vérifier les consignes de votre mairie si vous devez déclarer avant l\u2019ouverture d\u2019API Meublés.',
-          'Surveiller l\u2019ouverture du téléservice national annoncé pour le second semestre 2026.',
+          'Surveiller l\u2019ouverture du téléservice national, prévue au premier trimestre 2027.',
           'Prévoir de demander un nouveau numéro national pour chaque meublé mis en location.',
         ].map((item, index) => (
           <div className="flex gap-4" key={item}>
@@ -550,7 +549,8 @@ export default function ArticleApiMeubles() {
         <p className="text-muted leading-comfortable">
           Le changement à retenir est clair : l&apos;enregistrement des meublés de tourisme devient
           national, et tous les loueurs devront obtenir un nouveau numéro via API Meublés. Le
-          service final n&apos;est pas encore ouvert aux propriétaires, mais la bascule est engagée.
+          téléservice n&apos;est pas encore ouvert aux propriétaires : la DGE prévoit sa mise en
+          service au premier trimestre 2027.
         </p>
       </div>
     </ArticleLayout>
