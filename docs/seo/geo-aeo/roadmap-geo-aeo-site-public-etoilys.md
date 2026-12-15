@@ -580,6 +580,8 @@ Relier les contenus à des personnes identifiables et rendre explicite la métho
 
 Mise à jour du 1er novembre 2026 : l’abattement de `71 %` n’est plus bloqué par ces tests, ni dans les contenus ni dans les snippets SEO, car il redevient un paramètre d’actualité avec l’amendement n° I-540 du PLF 2027 (meublés de tourisme classés). L’ancien plafond de `188 700 €` reste traité comme un repère historique explicite, et les seuils de `77 700 €` et `83 600 €` restent rattachés à leur période fiscale.
 
+Mise à jour du 15 décembre 2026 : l’abattement de `71 %` n’est plus une mesure du PLF 2027 pour les meublés de tourisme classés. Le vote du 30 octobre est tombé avec le rejet du budget le 4 novembre, et la mesure ne figure pas dans le texte du 49.3 de décembre. Il doit donc être présenté comme écarté, et non comme une règle à venir.
+
 ## 7.1 Audit transversal
 
 - [x] **`[CODEX]`** Rechercher dans le repo toutes les occurrences de :

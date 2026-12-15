@@ -49,7 +49,7 @@ export const ARTICLE_STRUCTURED_DATA: ArticleStructuredDataConfig[] = [
     description:
       'Affichage, déclaration, taxe de séjour et plateformes : démarches à effectuer après le classement de votre meublé de tourisme.',
     datePublished: '2026-07-08',
-    dateModified: '2026-07-08',
+    dateModified: '2026-12-15',
     imageKey: 'articleApresClassement',
     authorId: 'florian-grisorio',
   },
@@ -59,7 +59,7 @@ export const ARTICLE_STRUCTURED_DATA: ArticleStructuredDataConfig[] = [
     description:
       "API Meublés, plateformes, numéro d'enregistrement, jours loués : quelles données sont transmises aux communes et ce que cela change.",
     datePublished: '2026-06-14',
-    dateModified: '2026-06-14',
+    dateModified: '2026-12-15',
     imageKey: 'articleTransmissionDonnees',
     authorId: 'florian-grisorio',
   },
@@ -69,7 +69,7 @@ export const ARTICLE_STRUCTURED_DATA: ArticleStructuredDataConfig[] = [
     description:
       'Fiscalité, 90 jours, DPE, copropriété et enregistrement : points clés des évolutions 2025-2026.',
     datePublished: '2026-03-03',
-    dateModified: '2026-06-07',
+    dateModified: '2026-12-15',
     imageKey: 'articleMeubles20252026',
     authorId: 'florian-grisorio',
   },
@@ -89,7 +89,7 @@ export const ARTICLE_STRUCTURED_DATA: ArticleStructuredDataConfig[] = [
     description:
       "Airbnb en résidence principale : 120 jours par an par défaut, jusqu'à 90 si la commune l'abaisse. Qui est concerné, quelle amende, que vérifier ?",
     datePublished: '2026-03-27',
-    dateModified: '2026-11-09',
+    dateModified: '2026-12-15',
     imageKey: 'articleResidence90Jours',
     authorId: 'florian-grisorio',
   },
@@ -147,9 +147,9 @@ export const ARTICLE_STRUCTURED_DATA: ArticleStructuredDataConfig[] = [
     path: '/actualites/api-meubles-declaration-meuble-tourisme',
     headline: 'API Meublés : tous les propriétaires devront déclarer leur meublé de tourisme',
     description:
-      'Tous les loueurs devront obtenir un numéro d\u2019enregistrement national via API Meublés. Voici ce qui change à partir du 20 mai 2026.',
+      'Le téléservice national API Meublés est prévu au premier trimestre 2027. Qui devra demander un numéro d\u2019enregistrement et que faire en attendant ?',
     datePublished: '2026-05-18',
-    dateModified: '2026-06-07',
+    dateModified: '2026-12-15',
     imageKey: 'articleApiMeubles',
     authorId: 'florian-grisorio',
   },
@@ -167,9 +167,9 @@ export const ARTICLE_STRUCTURED_DATA: ArticleStructuredDataConfig[] = [
     path: '/actualites/plf-2027-meubles-tourisme',
     headline: 'PLF 2027 : ce qui pourrait changer pour les propriétaires de meublés de tourisme',
     description:
-      'Micro-BIC à 71 % pour les meublés classés, plafonnement de l’amortissement LMNP retiré : ce que les députés ont changé dans le PLF 2027 le 30 octobre.',
+      'L’amortissement LMNP serait plafonné, même pour les loueurs déjà en activité, et les 71 % écartés pour les meublés classés : le PLF 2027 après le 49.3.',
     datePublished: '2026-10-04',
-    dateModified: '2026-11-01',
+    dateModified: '2026-12-15',
     imageKey: 'articlePlf2027MeublesTourisme',
     authorId: 'florian-grisorio',
   },

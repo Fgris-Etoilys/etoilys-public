@@ -56,9 +56,10 @@ export const CARCASSONNE_TAX_MODULE: LocalV6TaxModule = {
 
 // Sources vérifiées le 9 novembre 2026. Le paiement mensuel suit le bandeau du portail communal, dont
 // la rubrique « Reversement » liste encore des échéances trimestrielles. Le numéro d’enregistrement
-// national est annoncé par ce portail pour le quatrième trimestre 2026, sans date ni ouverture
-// confirmée : revoir la première carte à son ouverture. Aucune de ces trois pages ne présente
-// d’organisme de contrôle concurrent.
+// national est annoncé par ce portail pour le quatrième trimestre 2026 ; la DGE prévoit désormais le
+// premier trimestre 2027 (page du 26 novembre 2026), sans date ni ouverture confirmée : revoir la
+// première carte à son ouverture. Aucune de ces trois pages ne présente d’organisme de contrôle
+// concurrent.
 export const CARCASSONNE_TERRITORIAL_MODULE: LocalV6TerritorialModule = {
   type: 'territorial-service',
   title: 'Les démarches utiles pour votre meublé à Carcassonne',
